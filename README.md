@@ -54,6 +54,14 @@ Both sample accounts use the local demo password `SweetyDemo123!`.
 - View the highest, lowest, average, and count for the selected day, month to date, or previous calendar month. Daily reports list readings by slot. For 15 October, the month-to-date range is 1–15 October and the monthly range is 1–30 September.
 - Browse or search paginated readings. The Monthly report includes a Recharts line chart by time slot.
 
+## Screenshots
+
+- [Login](docs/screenshots/login.png)
+- [Reading history and pagination](docs/screenshots/readings.png)
+- [Monthly report and glucose chart](docs/screenshots/monthly-report.png)
+
+See [Implementation coverage and bonus features](docs/implementation-coverage.md) for the feature checklist and demo steps.
+
 ## Notes
 
 - Date-only values use `YYYY-MM-DD`. UTC defines today for reading validation and sample data.
